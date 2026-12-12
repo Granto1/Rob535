@@ -1,0 +1,4 @@
+model,overall_map,normal_map,motion_blur_map,low_light_map
+EFH,24.93,27.42,20.98,18.36
+SODFormer,19.82,23.35,17.03,11.83
+FAOD,30.50,33.74,26.68,20.93

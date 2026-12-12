@@ -1,0 +1,3 @@
+# Results provenance
+
+`summary.csv` transcribes the paper's final reported values, in percent. `sodformer_trial_metrics.json` is extracted from the recovered 32-frame-per-recording trial output (1,364 scored frames); it is not the full test result. `faod_overall_metrics.txt` contains recovered overall metric lines (AP on a 0–1 scale). The recovered FAOD overall AP rounds to 30.53%, rather than the manuscript's 30.50%. Full EFH and SODFormer evaluation outputs and FAOD subset logs were not available in this package. Do not treat the summary as independently verified by the included logs. Relative degradation is computed from rounded manuscript values and may differ slightly from earlier tables.

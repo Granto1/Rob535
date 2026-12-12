@@ -1,0 +1,7 @@
+Recovered overall evaluation metric lines (not condition-specific):
+│          test/AP          │    0.30526847904644744    │
+│        test/AP_50         │    0.5750105186650866     │
+│        test/AP_75         │    0.2852385413555382     │
+│         test/AP_L         │    0.5327532151630889     │
+│         test/AP_M         │    0.38187856986196855    │
+│         test/AP_S         │    0.23706412895579942    │
